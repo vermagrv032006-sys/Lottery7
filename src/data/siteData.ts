@@ -148,7 +148,7 @@ export const ROUTE_META: Record<RoutePath, RouteMeta> = {
   '/sitemap': {
     path: '/sitemap',
     label: 'All Pages',
-    title: 'All Pages – Lottery 7',
+    title: 'All Lottery 7 Pages – Complete WinGo & K3 Directory',
     description:
       'Browse every Lottery 7 page including register, login, APK, WinGo, bonus chart, recharge, withdraw, and all games.',
     priority: '0.4',

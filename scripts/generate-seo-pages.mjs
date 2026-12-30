@@ -98,7 +98,7 @@ const ROUTES = [
   },
   {
     path: '/sitemap',
-    title: 'All Pages – Lottery 7',
+    title: 'All Lottery 7 Pages – Complete WinGo & K3 Directory',
     description:
       'Browse every Lottery 7 page including register, login, APK, WinGo, bonus chart, recharge, withdraw, and all games.',
     h1: 'All Lottery 7 Pages',
@@ -274,7 +274,7 @@ for (const route of ROUTES) {
     '@graph': graph,
   });
 
-  const headInject = `\n    <link rel="canonical" href="${canonicalUrl}" />\n    <script type="application/ld+json">${routeLd}</script>\n  </head>`;
+  const headInject = `\n    <link rel="canonical" href="${canonicalUrl}" />\n    <script type="application/ld+json" id="ld-json-route">${routeLd}</script>\n  </head>`;
   html = html.replace('</head>', headInject);
 
   // Inject unique static semantic fallback inside <noscript> for non-JS crawlers
