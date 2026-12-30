@@ -1,0 +1,439 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand: #E8453C;
+  --color-brand-dark: #C82822;
+  --color-brand-deep: #991B1B;
+  --color-brand-soft: #FEF2F1;
+  --color-gold: #D97706;
+  --color-gold-bright: #F59E0B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Smooth Brand & CTA Animations */
+@keyframes l7Float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes l7DigitPop {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.08) rotate(-2deg);
+  }
+}
+
+@keyframes l7Shimmer {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  65%, 100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+@keyframes l7GlowPulse {
+  0%, 100% {
+    box-shadow: 0 8px 24px -6px rgba(200, 40, 34, 0.45), 0 0 0 0 rgba(232, 69, 60, 0.35);
+  }
+  50% {
+    box-shadow: 0 12px 30px -4px rgba(200, 40, 34, 0.6), 0 0 0 7px rgba(232, 69, 60, 0);
+  }
+}
+
+@keyframes l7SoftPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(200, 40, 34, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(200, 40, 34, 0);
+  }
+}
+
+.animate-l7-float {
+  animation: l7Float 3.6s ease-in-out infinite;
+}
+
+.animate-l7-digit {
+  display: inline-block;
+  animation: l7DigitPop 2.8s ease-in-out infinite;
+}
+
+.btn-register-anim {
+  position: relative;
+  overflow: hidden;
+  animation: l7GlowPulse 2.4s ease-in-out infinite;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+
+.btn-register-anim::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.38) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: l7Shimmer 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.btn-register-anim:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.btn-register-anim:active {
+  transform: scale(0.97);
+}
+
+.btn-login-anim {
+  position: relative;
+  overflow: hidden;
+  animation: l7SoftPulse 3s ease-in-out infinite;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-login-anim:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.btn-login-anim:active {
+  transform: scale(0.97);
+}
+
+/* Animated Phone Screenshot & On-Image Pointer Arrows */
+@keyframes l7PhoneFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes l7NudgeLeft {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateX(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateX(-6px);
+  }
+}
+
+@keyframes l7NudgeRight {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateX(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateX(6px);
+  }
+}
+
+@keyframes l7NudgeDown {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(6px);
+  }
+}
+
+@keyframes l7NudgeUp {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-6px);
+  }
+}
+
+@keyframes l7PinRadar {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes l7BoxGlow {
+  0%, 100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 0.38;
+  }
+}
+
+.animate-l7-phone {
+  animation: l7PhoneFloat 4.8s ease-in-out infinite;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+}
+
+.animate-l7-phone:hover {
+  animation-play-state: paused;
+  transform: translateY(-4px) scale(1.018);
+  box-shadow: 0 24px 48px -12px rgba(200, 40, 34, 0.28);
+}
+
+.arrow-nudge-left {
+  animation: l7NudgeLeft 1.4s ease-in-out infinite;
+}
+
+.arrow-nudge-right {
+  animation: l7NudgeRight 1.4s ease-in-out infinite;
+}
+
+.arrow-nudge-down {
+  animation: l7NudgeDown 1.4s ease-in-out infinite;
+}
+
+.arrow-nudge-up {
+  animation: l7NudgeUp 1.4s ease-in-out infinite;
+}
+
+.animate-pin-radar {
+  animation: l7PinRadar 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.animate-box-glow {
+  animation: l7BoxGlow 1.6s ease-in-out infinite;
+}
+
+@keyframes l7FadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+@keyframes l7GoldShine {
+  0%, 100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.18);
+  }
+}
+
+@keyframes l7HeroSheen {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  55%, 100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-fade-up {
+  animation: l7FadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: l7FadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: l7FadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+}
+
+.animate-fade-up-delay-3 {
+  animation: l7FadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
+
+.animate-gold-shine {
+  animation: l7GoldShine 2.4s ease-in-out infinite;
+}
+
+.hero-card-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card-sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 35%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: l7HeroSheen 5.5s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.l7-card-lift {
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.l7-card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px -10px rgba(200, 40, 34, 0.18);
+}
+
+/* Signature Animated Lottery 7 Logo (Top-Left Header & Hero) */
+@keyframes l7LogoPulseGlow {
+  0%, 100% {
+    box-shadow: 0 2px 10px -2px rgba(200, 40, 34, 0.35), 0 0 0 0 rgba(232, 69, 60, 0.28);
+  }
+  50% {
+    box-shadow: 0 4px 16px -2px rgba(200, 40, 34, 0.5), 0 0 0 4px rgba(232, 69, 60, 0);
+  }
+}
+
+@keyframes l7LogoBreath {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes l7LogoHeroBreath {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translateY(-6px) rotate(-1.5deg) scale(1.03);
+  }
+  66% {
+    transform: translateY(-4px) rotate(1.5deg) scale(1.03);
+  }
+}
+
+@keyframes l7LogoSheenSweep {
+  0% {
+    transform: translateX(-160%) skewX(-24deg);
+  }
+  55%, 100% {
+    transform: translateX(260%) skewX(-24deg);
+  }
+}
+
+.l7-logo-badge {
+  position: relative;
+  overflow: hidden;
+  animation: l7LogoBreath 3.2s ease-in-out infinite, l7LogoPulseGlow 2.8s ease-in-out infinite;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.l7-logo-badge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: l7LogoSheenSweep 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.group:hover .l7-logo-badge {
+  transform: scale(1.06);
+}
+
+.l7-logo-hero {
+  position: relative;
+  overflow: hidden;
+  animation: l7LogoHeroBreath 4.2s ease-in-out infinite, l7LogoPulseGlow 2.6s ease-in-out infinite;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.l7-logo-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: l7LogoSheenSweep 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.l7-logo-hero:hover {
+  transform: scale(1.07) rotate(-2deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-l7-float,
+  .animate-l7-digit,
+  .animate-l7-phone,
+  .arrow-nudge-left,
+  .arrow-nudge-right,
+  .arrow-nudge-down,
+  .arrow-nudge-up,
+  .animate-pin-radar,
+  .animate-box-glow,
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-fade-up-delay-3,
+  .animate-gold-shine,
+  .hero-card-sheen::before,
+  .l7-logo-badge,
+  .l7-logo-badge::after,
+  .l7-logo-hero,
+  .l7-logo-hero::after,
+  .btn-register-anim,
+  .btn-register-anim::after,
+  .btn-login-anim {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

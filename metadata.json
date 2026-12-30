@@ -1,0 +1,6 @@
+{
+  "name": "Lottery7 – Lottery Seven Register, Login & APK",
+  "description": "Lottery Seven (Lottery7) official portal for register, login, APK download, deposit bonus chart up to ₹777, UPI recharge, fast withdrawal, and WinGo play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
