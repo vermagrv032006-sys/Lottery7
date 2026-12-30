@@ -37,22 +37,24 @@ export function DepositBonusHero() {
 
         {/* Animated Primary Register & Login Buttons */}
         <div className="animate-fade-up-delay-1 mx-auto mt-6 flex max-w-md flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
-          <button
-            type="button"
-            onClick={(e) => e.preventDefault()}
+          <a
+            href={SITE_BRAND.registerUrl}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
             className="btn-register-anim inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-dark via-brand to-brand-dark px-8 py-3.5 text-sm font-extrabold text-white whitespace-nowrap cursor-pointer"
           >
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             Register
-          </button>
-          <button
-            type="button"
-            onClick={(e) => e.preventDefault()}
+          </a>
+          <a
+            href={SITE_BRAND.registerUrl}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
             className="btn-login-anim inline-flex flex-1 items-center justify-center gap-2 rounded-full border-2 border-brand-dark bg-white px-8 py-3.5 text-sm font-extrabold text-brand-dark hover:bg-red-50 whitespace-nowrap cursor-pointer"
           >
             <LogIn className="h-4 w-4" aria-hidden="true" />
             Login
-          </button>
+          </a>
         </div>
 
         {/* Gift Code Copy Box */}
@@ -159,22 +161,24 @@ export function DepositBonusHero() {
 
             {/* Bottom CTA inside Hero Banner */}
             <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <button
-                type="button"
-                onClick={(e) => e.preventDefault()}
+              <a
+                href={SITE_BRAND.registerUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
                 className="btn-register-anim inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-amber-400 px-8 py-3 text-sm font-extrabold text-gray-950 hover:bg-amber-300 cursor-pointer whitespace-nowrap"
               >
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 Register Now
-              </button>
-              <button
-                type="button"
-                onClick={(e) => e.preventDefault()}
+              </a>
+              <a
+                href={SITE_BRAND.registerUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
                 className="btn-login-anim inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-white/50 bg-white/15 px-8 py-3 text-sm font-bold text-white hover:bg-white/25 cursor-pointer whitespace-nowrap backdrop-blur-xs"
               >
                 <LogIn className="h-4 w-4" aria-hidden="true" />
                 Login
-              </button>
+              </a>
             </div>
           </div>
         </div>

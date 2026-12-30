@@ -3,6 +3,7 @@ import {
   BONUS_RULES,
   SCREENSHOTS,
   SECOND_CHARGE_TIERS,
+  SITE_BRAND,
   THIRD_CHARGE_TIERS,
 } from '../data/siteData';
 
@@ -124,13 +125,14 @@ export function BonusTables() {
             ))}
           </ol>
           <div className="mt-6">
-            <button
-              type="button"
-              onClick={(e) => e.preventDefault()}
+            <a
+              href={SITE_BRAND.registerUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
               className="btn-register-anim inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-dark via-brand to-brand-dark px-6 py-2.5 text-xs font-extrabold text-white cursor-pointer"
             >
               Register Now
-            </button>
+            </a>
           </div>
         </div>
 

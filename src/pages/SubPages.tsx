@@ -76,22 +76,24 @@ function PageShell({
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={(e) => e.preventDefault()}
+            <a
+              href={SITE_BRAND.registerUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
               className="btn-register-anim inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-2.5 text-xs font-extrabold text-gray-950 hover:bg-amber-300 cursor-pointer"
             >
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               Register
-            </button>
-            <button
-              type="button"
-              onClick={(e) => e.preventDefault()}
+            </a>
+            <a
+              href={SITE_BRAND.registerUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
               className="btn-login-anim inline-flex items-center gap-2 rounded-full border border-white/50 bg-white/15 px-6 py-2.5 text-xs font-bold text-white hover:bg-white/25 cursor-pointer"
             >
               <LogIn className="h-4 w-4" aria-hidden="true" />
               Login
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -262,14 +264,15 @@ export function SubPage({ route, onNavigate }: SubPageProps) {
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <button
-                type="button"
-                onClick={(e) => e.preventDefault()}
+              <a
+                href={SITE_BRAND.registerUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
                 className="btn-register-anim inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-dark via-brand to-brand-dark px-7 py-3 text-sm font-extrabold text-white cursor-pointer"
               >
                 <Download className="h-4 w-4" aria-hidden="true" />
                 Register &amp; Get App
-              </button>
+              </a>
               <button
                 type="button"
                 onClick={() => onNavigate('/register')}

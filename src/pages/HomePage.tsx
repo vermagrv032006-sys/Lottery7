@@ -31,6 +31,7 @@ import {
   RoutePath,
   SCREENSHOTS,
   SELECT_WINGO_STEPS,
+  SITE_BRAND,
   WITHDRAW_STEPS,
 } from '../data/siteData';
 
@@ -206,13 +207,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
             steps={REGISTER_STEPS}
           />
           <div className="mt-10 flex flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={(e) => e.preventDefault()}
+            <a
+              href={SITE_BRAND.registerUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
               className="btn-register-anim inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-dark via-brand to-brand-dark px-7 py-3 text-sm font-extrabold text-white cursor-pointer"
             >
               Register
-            </button>
+            </a>
             <button
               type="button"
               onClick={() => onNavigate('/register')}
@@ -237,13 +239,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
             reverse
           />
           <div className="mt-10 flex flex-wrap gap-3">
-            <button
-              type="button"
-              onClick={(e) => e.preventDefault()}
+            <a
+              href={SITE_BRAND.registerUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
               className="btn-login-anim inline-flex items-center justify-center rounded-full border-2 border-brand-dark bg-white px-7 py-2.5 text-sm font-extrabold text-brand-dark hover:bg-red-50 cursor-pointer"
             >
               Login
-            </button>
+            </a>
             <button
               type="button"
               onClick={() => onNavigate('/login')}

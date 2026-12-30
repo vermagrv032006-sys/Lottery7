@@ -26,6 +26,7 @@ export const SITE_BRAND = {
   name: 'Lottery 7',
   shortName: 'Lottery7',
   domain: 'https://lottery7.cv',
+  registerUrl: 'https://www.lottery7g.com/#/register?invitationCode=67661103986',
   logo: '/assets/aistudio/20261230_183831_e682c6de.jpg',
   depositBanner: '/src/assets/images/deposit_bonus_banner_1798636332261.jpg',
   giftCode: '01F844E3C9F23E4A0C4ED4ED2C85EE54',

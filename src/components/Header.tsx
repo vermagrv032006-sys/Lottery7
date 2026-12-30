@@ -79,22 +79,24 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
           })}
         </nav>
 
-        {/* Zone 3: Animated Login / Register Buttons (intentionally no external redirect yet) */}
+        {/* Zone 3: Animated Login / Register Buttons */}
         <div className="flex items-center gap-2.5 shrink-0">
-          <button
-            type="button"
-            onClick={(e) => e.preventDefault()}
+          <a
+            href={SITE_BRAND.registerUrl}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
             className="btn-login-anim hidden sm:inline-flex items-center justify-center rounded-md border border-brand-dark bg-white px-4 py-2 text-xs font-bold text-brand-dark hover:bg-red-50 whitespace-nowrap shrink-0 cursor-pointer"
           >
             Login
-          </button>
-          <button
-            type="button"
-            onClick={(e) => e.preventDefault()}
+          </a>
+          <a
+            href={SITE_BRAND.registerUrl}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
             className="btn-register-anim inline-flex items-center justify-center rounded-md bg-gradient-to-r from-brand-dark via-brand to-brand-dark px-5 py-2 text-xs font-bold text-white whitespace-nowrap shrink-0 cursor-pointer"
           >
             Register
-          </button>
+          </a>
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
@@ -143,13 +145,14 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
             ))}
           </nav>
           <div className="mt-3 pt-3 border-t border-gray-100">
-            <button
-              type="button"
-              onClick={(e) => e.preventDefault()}
+            <a
+              href={SITE_BRAND.registerUrl}
+              target="_blank"
+              rel="noopener noreferrer nofollow"
               className="btn-login-anim flex w-full items-center justify-center rounded-md border border-brand-dark px-4 py-2.5 text-sm font-bold text-brand-dark hover:bg-red-50 cursor-pointer"
             >
               Login
-            </button>
+            </a>
           </div>
         </div>
       )}
