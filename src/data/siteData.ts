@@ -1,3 +1,5 @@
+import depositBannerWebp from '../assets/images/bonus_1000_banner_1798741210715.webp';
+
 export type RoutePath =
   | '/'
   | '/register'
@@ -28,9 +30,11 @@ export const SITE_BRAND = {
   domain: 'https://lottery7.cv',
   registerUrl: 'https://www.uulottery7.com/#/register?invitationCode=67661103986',
   logo: '/assets/aistudio/20261230_183831_e682c6de.jpg',
-  depositBanner: '/src/assets/images/deposit_bonus_banner_1798636332261.jpg',
+  depositBanner: '/src/assets/images/bonus_1000_banner_1798741210715.jpg',
+  depositBannerWebp,
+  voiceNote: '/audio/lottery7-bonus-voice.mp3',
   giftCode: '01F844E3C9F23E4A0C4ED4ED2C85EE54',
-  lastUpdated: 'December 30, 2026',
+  lastUpdated: 'January 2, 2027',
 };
 
 export const SCREENSHOTS = {
@@ -49,123 +53,123 @@ export const SCREENSHOTS = {
 export const ROUTE_META: Record<RoutePath, RouteMeta> = {
   '/': {
     path: '/',
-    label: 'Home',
-    title: 'Lottery 7 – Online WinGo & K3 Game, Login & Register',
+    label: 'Lottery 7',
+    title: 'Lottery 7 – Lottery7 Official Login, Register & APK',
     description:
-      'Lottery 7 (7 Lottery) is an online WinGo and K3 gaming platform with register, login, Android APK, ₹777 bonus chart, UPI & USDT payments.',
+      'Lottery 7 (Lottery7) official platform for fast Login, Register, ₹1,000 bonus rewards, Android APK download, and WinGo & K3 games with instant UPI.',
     priority: '1.0',
     changefreq: 'daily',
     h1: 'Lottery 7',
-    summary: 'Online WinGo and K3 gaming and entertainment platform with register, login, APK, and ₹777 recharge bonus chart.',
+    summary: 'Official Lottery 7 (Lottery7) platform with Login, Register, Android APK, ₹1,000 bonus, and WinGo & K3 games.',
   },
   '/register': {
     path: '/register',
-    label: 'Lottery 7 Register',
-    title: 'Lottery 7 Register – Create Account for WinGo & K3',
+    label: 'Register Account',
+    title: 'Register Account – Step-by-Step Sign Up | Lottery 7',
     description:
-      'Complete Lottery 7 register in seconds to play WinGo and K3 games. Enter your +91 mobile number, set and confirm password, and tap Register.',
-    priority: '0.85',
+      'Create a new account in seconds for WinGo & K3 games. Enter your +91 mobile number, set and confirm password, accept terms, and tap Register.',
+    priority: '0.6',
     changefreq: 'weekly',
-    h1: 'Lottery 7 Register',
+    h1: 'Register on Lottery 7 (Lottery7)',
     summary: 'Enter phone number, set password, confirm password, accept terms, and tap Register.',
   },
   '/login': {
     path: '/login',
-    label: 'Lottery 7 Login',
-    title: 'Lottery 7 Login – Sign In to Play WinGo & K3 Games',
+    label: 'Member Login Guide',
+    title: 'Member Login Guide & Password Help | Lottery7',
     description:
-      'Sign in to Lottery 7 using your registered +91 mobile number and password to access WinGo, K3, 5D, recharge bonus, and wallet balance.',
-    priority: '0.85',
+      'Sign in quickly using your registered +91 mobile number or email and password to access WinGo, K3, bonus rewards, and wallet balance.',
+    priority: '0.6',
     changefreq: 'weekly',
-    h1: 'Lottery 7 Login',
+    h1: 'Login Guide for Lottery 7 (Lottery7)',
     summary: 'Enter your phone number, password, and tap Log in.',
   },
   '/apk': {
     path: '/apk',
-    label: 'Lottery 7 APK',
-    title: 'Lottery 7 APK – Android App for WinGo & K3 Games',
+    label: 'Android APK Setup',
+    title: 'Android APK Download & Home Screen Setup | Lottery 7',
     description:
-      'Download the Lottery 7 APK or add the home screen shortcut for faster WinGo and K3 game play, smooth login, and quick wallet access.',
-    priority: '0.8',
+      'Install the Android APK or add the home screen shortcut for faster WinGo and K3 gameplay, one-tap sign in, and quick wallet access.',
+    priority: '0.6',
     changefreq: 'weekly',
-    h1: 'Lottery 7 APK',
-    summary: 'Install on Android or add a home screen shortcut for WinGo and K3 play.',
+    h1: 'Android APK Guide – Lottery 7',
+    summary: 'Install on Android or add a home screen shortcut for smooth mobile access.',
   },
   '/wingo': {
     path: '/wingo',
-    label: 'WinGo Game',
-    title: 'Lottery 7 WinGo – 30sec, 1Min, Big & Small Game',
+    label: 'WinGo & K3 Rules',
+    title: 'WinGo 30sec, 1Min & K3 Game Rules | Lottery 7',
     description:
-      'Learn how to open WinGo from the Lottery 7 lobby and play 30sec, 1Min, 3Min, and 5Min rounds with Big, Small, Green, Red, and Violet.',
-    priority: '0.8',
+      'Learn how to open WinGo from the lobby and play 30sec, 1Min, 3Min, and 5Min rounds with Big, Small, Green, Red, Violet, and K3 dice.',
+    priority: '0.5',
     changefreq: 'weekly',
-    h1: 'Lottery 7 WinGo Game',
+    h1: 'WinGo & K3 Game Rules',
     summary: 'Select Lottery, open WinGo, pick WinGo 30sec, and choose Big or Small.',
   },
   '/bonus': {
     path: '/bonus',
-    label: 'Bonus Chart',
-    title: 'Lottery 7 Bonus Chart – Up to ₹777 Recharge Rewards',
+    label: 'Bonus Rewards',
+    title: 'Welcome & ₹1,000 Deposit Bonus Rewards | Lottery7',
     description:
-      'Check the Lottery 7 2nd and 3rd recharge bonus chart up to ₹777, attendance bonus, first gift, betting rebate, and gift code redemption.',
-    priority: '0.75',
+      'View the ₹1,000 welcome & recharge bonus chart, daily attendance streaks, first gift, betting rebate, and gift code redemption steps.',
+    priority: '0.5',
     changefreq: 'weekly',
-    h1: 'Lottery 7 Bonus Chart',
-    summary: 'Full 2nd & 3rd recharge reward tiers, daily attendance bonus, and rules.',
+    h1: '₹1,000 Bonus & Recharge Rewards',
+    summary: 'Up to ₹1,000 recharge reward tiers, daily attendance bonus, and official rules.',
   },
   '/recharge': {
     path: '/recharge',
-    label: 'Recharge',
-    title: 'Lottery 7 Recharge – UPI-QR, Paytm & USDT Deposit',
+    label: 'Deposit & Recharge',
+    title: 'UPI-QR, Paytm & USDT Deposit Steps | Lottery 7',
     description:
-      'Recharge your Lottery 7 wallet via UPI-QR (+2%), Paytm-QR (+2%), ARPay (+2%), USDT-TRC20 (+3%), or USDT-BEP20 (+3%) to play WinGo and K3.',
-    priority: '0.75',
+      'Recharge your wallet via UPI-QR (+2%), Paytm-QR (+2%), ARPay (+2%), USDT-TRC20 (+3%), or USDT-BEP20 (+3%) with Smart pick routing.',
+    priority: '0.5',
     changefreq: 'monthly',
-    h1: 'Lottery 7 Recharge',
+    h1: 'Deposit & Recharge Steps',
     summary: 'Select UPI-QR, choose deposit amount, and tap Deposit.',
   },
   '/withdraw': {
     path: '/withdraw',
-    label: 'Withdraw',
-    title: 'Lottery 7 Withdraw – Bank Card, UPI, ARPay & USDT',
+    label: 'Withdrawal Steps',
+    title: 'Bank Card, UPI & ARPay Withdrawal Steps | Lottery7',
     description:
-      'Withdraw your Lottery 7 balance easily via Bank Card, UPI, ARPay, or USDT with quick amount tiers from ₹200 to ₹50,000.',
-    priority: '0.75',
+      'Withdraw your balance smoothly via Bank Card, UPI, ARPay, or USDT with quick preset amounts ranging from ₹200 up to ₹50,000.',
+    priority: '0.5',
     changefreq: 'monthly',
-    h1: 'Lottery 7 Withdraw',
+    h1: 'Withdrawal Steps & Methods',
     summary: 'Transfer your balance safely using Bank Card, UPI, ARPay, or USDT.',
   },
   '/games': {
     path: '/games',
-    label: 'Lottery 7 Games',
-    title: 'Lottery 7 Games – WinGo, K3, 5D, Slots & Casino',
+    label: 'All Games Lobby',
+    title: 'All Lobby Games: WinGo, K3, 5D & Casino | Lottery 7',
     description:
-      'Explore all Lottery 7 game categories including WinGo, K3 dice, 5D lottery, Moto Racing, Slots, Fishing, PVC, Sports, and live Casino.',
-    priority: '0.75',
+      'Explore all game categories in one wallet including WinGo, K3 dice, 5D draws, Moto Racing, Slots, Fishing, PVC, Sports, and live Casino.',
+    priority: '0.5',
     changefreq: 'weekly',
-    h1: 'Lottery 7 Games',
+    h1: 'All Games & Account Overview',
     summary: 'WinGo, K3, 5D, Moto Racing, Slots, Fishing, PVC, Sports, and Casino in one wallet.',
   },
   '/sitemap': {
     path: '/sitemap',
     label: 'All Pages',
-    title: 'All Lottery 7 Pages – Complete WinGo & K3 Directory',
+    title: 'Complete Page Directory | Lottery 7',
     description:
-      'Browse every Lottery 7 page including register, login, APK, WinGo, bonus chart, recharge, withdraw, and all games.',
-    priority: '0.4',
+      'Browse every Lottery 7 (Lottery7) guide section including register, login, APK, WinGo, ₹1,000 bonus chart, recharge, withdraw, and games.',
+    priority: '0.3',
     changefreq: 'monthly',
-    h1: 'All Lottery 7 Pages',
-    summary: 'Complete directory of every Lottery 7 section.',
+    h1: 'All Site Sections',
+    summary: 'Complete directory of every guide section.',
   },
   '/privacy': {
     path: '/privacy',
     label: 'Privacy & 18+ Policy',
-    title: 'Privacy Policy & Responsible Play – Lottery 7',
+    title: '18+ Responsible Play & Privacy Notice | Lottery 7',
     description:
-      'Privacy notice, 18+ responsible play guidelines, and account safety tips for Lottery 7 WinGo and K3 game players.',
+      'Strict 18+ age requirement, responsible play guidelines, financial risk notice, and account safety tips for Lottery 7 (Lottery7) users.',
     priority: '0.3',
     changefreq: 'yearly',
-    h1: 'Privacy Policy & Responsible Play',
+    h1: 'Privacy Policy & 18+ Responsible Play',
     summary: 'Safety guidelines, 18+ age requirement, and member notice.',
   },
 };
@@ -187,7 +191,7 @@ export const SECOND_CHARGE_TIERS: BonusTier[] = [
   { charge: '₹2,000', chargeNum: 2000, reward: '₹117', rewardNum: 117, percent: '5.9%' },
   { charge: '₹3,000', chargeNum: 3000, reward: '₹177', rewardNum: 177, percent: '5.9%' },
   { charge: '₹5,000', chargeNum: 5000, reward: '₹377', rewardNum: 377, percent: '7.5%' },
-  { charge: '₹10,000', chargeNum: 10000, reward: '₹777', rewardNum: 777, percent: '7.8%' },
+  { charge: '₹10,000', chargeNum: 10000, reward: '₹1,000', rewardNum: 1000, percent: '10.0%' },
 ];
 
 export const THIRD_CHARGE_TIERS: BonusTier[] = [
@@ -195,13 +199,13 @@ export const THIRD_CHARGE_TIERS: BonusTier[] = [
   { charge: '₹1,000', chargeNum: 1000, reward: '₹77', rewardNum: 77, percent: '7.7%' },
   { charge: '₹2,000', chargeNum: 2000, reward: '₹117', rewardNum: 117, percent: '5.9%' },
   { charge: '₹5,000', chargeNum: 5000, reward: '₹377', rewardNum: 377, percent: '7.5%' },
-  { charge: '₹10,000', chargeNum: 10000, reward: '₹777', rewardNum: 777, percent: '7.8%' },
+  { charge: '₹10,000', chargeNum: 10000, reward: '₹1,000', rewardNum: 1000, percent: '10.0%' },
 ];
 
 export const BONUS_RULES = [
-  'This promotion is only applicable to the LOTTERY7 platform.',
+  'This promotion is only applicable to the official Lottery 7 (Lottery7) platform.',
   'The bonus for the day will be settled and distributed after 0:00 midnight.',
-  'This bonus is a benefit provided by the LOTTERY7 platform for all real members. Any illegal behaviors that take advantage of this benefit will not be allowed. LOTTERY7 reserves the right to freeze and cancel the account balance and cancel the member status.',
+  'This bonus is provided for verified real members. Any abusive or duplicate-account activity is strictly prohibited under platform rules.',
 ];
 
 export const DEPOSIT_METHODS = [
@@ -632,19 +636,19 @@ export const HOME_JUMP_LINKS = [
 
 export const LOTTERY7_FEATURES = [
   {
-    title: 'Fast WinGo & K3 Rounds',
+    title: 'Fast WinGo & K3 Rounds on Lottery 7',
     desc: 'Switch between 30sec, 1Min, 3Min, and 5Min WinGo rounds plus K3 dice and 5D number draws with live period countdowns.',
   },
   {
-    title: '2nd & 3rd Recharge Bonus up to ₹777',
-    desc: 'New and active members receive structured bonus tiers on second and third deposits, settled daily after 0:00 midnight.',
+    title: 'Up to ₹1,000 Welcome & Recharge Bonus',
+    desc: 'New and active Lottery7 members unlock welcome & recharge reward tiers up to ₹1,000, settled daily after 0:00 midnight.',
   },
   {
     title: 'Extra +2% UPI & +3% USDT Bonus',
     desc: 'Use UPI-QR, Innate UPI-QR, Paytm-QR, or ARPay for +2% deposit credit, or USDT-TRC20 / BEP20 for +3% extra.',
   },
   {
-    title: 'Single-Wallet Multi-Game Lobby',
+    title: 'Single-Wallet Lottery7 Lobby',
     desc: 'Access WinGo, K3, 5D, Moto Racing, Slots, Fishing, PVC card games, Sports, and live Casino with one balance.',
   },
   {
@@ -687,30 +691,30 @@ export const PLAYER_PROTECTION_POINTS = [
   },
   {
     title: 'Strict 18+ Responsible Play',
-    desc: 'Lottery 7 is strictly for adults 18+. Set a personal budget, play for entertainment only, and follow your state laws.',
+    desc: 'Lottery 7 (Lottery7) is strictly for adults 18+. Set a personal budget, play for entertainment only, and follow your state laws.',
   },
 ];
 
 export const FAQ_ITEMS = [
   {
-    q: 'What is Lottery 7 (7 Lottery / Lottery7) and how do I register?',
-    a: 'Lottery 7 (also searched as Lottery7, 7 Lottery, or Lottery Seven) is an online gaming and entertainment platform featuring WinGo, K3, 5D, Moto Racing, Slots, Fishing, Sports, and Casino. To register, open the Lottery 7 Register section, enter your +91 mobile number, set and confirm a strong password, tick the Privacy Agreement, and press Register.',
+    q: 'What is Lottery 7 (Lottery7) and how do I register?',
+    a: 'Lottery 7 (also searched as Lottery7) is an online WinGo and K3 gaming platform featuring 5D, Moto Racing, Slots, Fishing, Sports, and Casino. To register on Lottery 7, tap Register, enter your +91 mobile number, set and confirm a strong password, tick the Privacy Agreement, and press Register to claim up to ₹1,000 bonus rewards.',
   },
   {
-    q: 'How much bonus do I get on my 2nd and 3rd deposit on Lottery 7?',
-    a: 'On the 2nd recharge: ₹300 gives ₹37, ₹500 gives ₹47, ₹1,000 gives ₹57, ₹2,000 gives ₹117, ₹3,000 gives ₹177, ₹5,000 gives ₹377, and ₹10,000 gives ₹777. On the 3rd recharge: ₹500 gives ₹57, ₹1,000 gives ₹77, ₹2,000 gives ₹117, ₹5,000 gives ₹377, and ₹10,000 gives ₹777. Bonuses are settled after 0:00 midnight.',
+    q: 'How do I complete Lottery 7 login and Lottery7 login?',
+    a: 'Tap the Login button at the top of Lottery 7 (Lottery7), select Phone Number (+91) or Email, enter your credentials, and tap Log in. If you forget your password, use "Forgot password?" on the login screen to reach customer service.',
+  },
+  {
+    q: 'How much bonus can I claim on Lottery 7 after registering?',
+    a: 'New and active Lottery 7 (Lottery7) members can claim up to ₹1,000 in welcome & recharge bonus rewards, plus daily attendance bonuses, +2% extra on UPI-QR/ARPay deposits, +3% on USDT deposits, and redeemable gift codes.',
   },
   {
     q: 'What is the Lottery 7 gift code?',
-    a: 'Once logged in, open Activity → Gifts (or Account → Gifts) and paste Gift Code 01F844E3C9F23E4A0C4ED4ED2C85EE54 to check for active redemption rewards.',
+    a: 'Once logged into Lottery 7 (Lottery7), open Activity → Gifts (or Account → Gifts) and paste Gift Code 01F844E3C9F23E4A0C4ED4ED2C85EE54 to check for active redemption rewards.',
   },
   {
-    q: 'How do I complete Lottery 7 login if I forget my password?',
-    a: 'Open the Lottery 7 Login screen, select Phone Number (+91) or Email, enter your credentials, and tap Log in. If you forget your password, tap "Forgot password?" on the login screen to reach customer service.',
-  },
-  {
-    q: 'How do I install the Lottery 7 APK on Android?',
-    a: 'Inside the Lottery7 lobby, tap the download icon in the top-right header or the "Add to Desktop" bar at the bottom. You can also install the 1.1.1.1 app recommended in the lobby for smoother browsing.',
+    q: 'How do I install the Lottery 7 APK (Lottery7 App) on Android?',
+    a: 'Inside the Lottery7 lobby, tap the download icon in the top-right header or the "Add to Desktop" bar at the bottom to install the Android shortcut/APK for instant access.',
   },
   {
     q: 'Which payment methods are supported for Recharge and Withdraw?',
@@ -718,10 +722,10 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'How does the WinGo game work on Lottery 7?',
-    a: 'From the lobby, tap Lottery → WINGO. Pick a round timer (30sec, 1Min, 3Min, or 5Min). Choose a Color (Green, Violet, or Red), an exact Number (0–9), or Big (5–9) / Small (0–4), pick a multiplier (X1 to X50), and confirm before the countdown reaches zero.',
+    a: 'From the Lottery 7 lobby, tap Lottery → WINGO. Pick a round timer (30sec, 1Min, 3Min, or 5Min). Choose a Color (Green, Violet, or Red), an exact Number (0–9), or Big (5–9) / Small (0–4), pick a multiplier (X1 to X50), and confirm before the countdown reaches zero.',
   },
   {
     q: 'How does Lottery 7 protect players and stay safe to use?',
-    a: 'Always verify HTTPS before signing in, use a unique strong password, avoid unverified third-party links promising guaranteed wins, review your Transaction history regularly, and participate responsibly only if you are 18 years or older and allowed by your local laws.',
+    a: 'Always verify HTTPS before signing in to Lottery7, use a strong password, avoid unverified third-party links promising guaranteed wins, review your Transaction history regularly, and play responsibly only if you are 18 years or older and allowed by your local laws.',
   },
 ];

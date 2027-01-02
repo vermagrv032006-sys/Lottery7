@@ -61,24 +61,6 @@
   }
 }
 
-@keyframes l7GlowPulse {
-  0%, 100% {
-    box-shadow: 0 8px 24px -6px rgba(200, 40, 34, 0.45), 0 0 0 0 rgba(232, 69, 60, 0.35);
-  }
-  50% {
-    box-shadow: 0 12px 30px -4px rgba(200, 40, 34, 0.6), 0 0 0 7px rgba(232, 69, 60, 0);
-  }
-}
-
-@keyframes l7SoftPulse {
-  0%, 100% {
-    box-shadow: 0 0 0 0 rgba(200, 40, 34, 0.22);
-  }
-  50% {
-    box-shadow: 0 0 0 5px rgba(200, 40, 34, 0);
-  }
-}
-
 .animate-l7-float {
   animation: l7Float 3.6s ease-in-out infinite;
 }
@@ -91,8 +73,8 @@
 .btn-register-anim {
   position: relative;
   overflow: hidden;
-  animation: l7GlowPulse 2.4s ease-in-out infinite;
-  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+  box-shadow: 0 10px 24px -6px rgba(200, 40, 34, 0.45);
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-register-anim::after {
@@ -112,6 +94,7 @@
 
 .btn-register-anim:hover {
   transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 14px 28px -6px rgba(200, 40, 34, 0.55);
 }
 
 .btn-register-anim:active {
@@ -121,7 +104,7 @@
 .btn-login-anim {
   position: relative;
   overflow: hidden;
-  animation: l7SoftPulse 3s ease-in-out infinite;
+  box-shadow: 0 2px 10px -2px rgba(200, 40, 34, 0.16);
   transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -314,15 +297,6 @@
 }
 
 /* Signature Animated Lottery 7 Logo (Top-Left Header & Hero) */
-@keyframes l7LogoPulseGlow {
-  0%, 100% {
-    box-shadow: 0 2px 10px -2px rgba(200, 40, 34, 0.35), 0 0 0 0 rgba(232, 69, 60, 0.28);
-  }
-  50% {
-    box-shadow: 0 4px 16px -2px rgba(200, 40, 34, 0.5), 0 0 0 4px rgba(232, 69, 60, 0);
-  }
-}
-
 @keyframes l7LogoBreath {
   0%, 100% {
     transform: scale(1);
@@ -356,7 +330,8 @@
 .l7-logo-badge {
   position: relative;
   overflow: hidden;
-  animation: l7LogoBreath 3.2s ease-in-out infinite, l7LogoPulseGlow 2.8s ease-in-out infinite;
+  box-shadow: 0 3px 12px -2px rgba(200, 40, 34, 0.38);
+  animation: l7LogoBreath 3.2s ease-in-out infinite;
   transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -382,7 +357,8 @@
 .l7-logo-hero {
   position: relative;
   overflow: hidden;
-  animation: l7LogoHeroBreath 4.2s ease-in-out infinite, l7LogoPulseGlow 2.6s ease-in-out infinite;
+  box-shadow: 0 10px 26px -6px rgba(200, 40, 34, 0.48);
+  animation: l7LogoHeroBreath 4.2s ease-in-out infinite;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -403,6 +379,42 @@
 
 .l7-logo-hero:hover {
   transform: scale(1.07) rotate(-2deg);
+}
+
+/* Crisp Hero Gradient, Offscreen Paint Optimization & Voice Equalizer */
+@keyframes l7EqBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.l7-hero-bg {
+  background: radial-gradient(circle at 18% 12%, rgba(232, 69, 60, 0.14) 0%, transparent 45%),
+              radial-gradient(circle at 84% 18%, rgba(245, 158, 11, 0.14) 0%, transparent 42%),
+              linear-gradient(180deg, #fff5f5 0%, #ffffff 55%, #ffffff 100%);
+}
+
+.l7-cv-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 650px;
+}
+
+.l7-eq-bar {
+  transform-origin: bottom;
+  animation: l7EqBar 0.8s ease-in-out infinite;
+}
+
+.l7-eq-bar-2 {
+  transform-origin: bottom;
+  animation: l7EqBar 0.65s ease-in-out 0.15s infinite;
+}
+
+.l7-eq-bar-3 {
+  transform-origin: bottom;
+  animation: l7EqBar 0.9s ease-in-out 0.3s infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -428,6 +440,10 @@
   .l7-logo-badge::after,
   .l7-logo-hero,
   .l7-logo-hero::after,
+  .l7-hero-bg,
+  .l7-eq-bar,
+  .l7-eq-bar-2,
+  .l7-eq-bar-3,
   .btn-register-anim,
   .btn-register-anim::after,
   .btn-login-anim {

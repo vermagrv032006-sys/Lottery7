@@ -43,7 +43,7 @@ const QUICK_LINKS: { label: string; desc: string; path: RoutePath; icon: typeof 
   { label: 'Register', desc: 'Create account fast', path: '/register', icon: UserPlus, accent: 'from-red-500 to-brand-dark' },
   { label: 'Login', desc: 'Phone & email sign in', path: '/login', icon: LogIn, accent: 'from-orange-500 to-red-600' },
   { label: 'APK Download', desc: 'Android app & desktop', path: '/apk', icon: Download, accent: 'from-gray-800 to-gray-950' },
-  { label: 'Bonus Chart', desc: '2nd & 3rd up to ₹777', path: '/bonus', icon: Gift, accent: 'from-amber-500 to-orange-600' },
+  { label: 'Bonus Chart', desc: 'Up to ₹1,000 rewards', path: '/bonus', icon: Gift, accent: 'from-amber-500 to-orange-600' },
   { label: 'Recharge', desc: 'UPI +2% & USDT +3%', path: '/recharge', icon: Wallet, accent: 'from-emerald-500 to-emerald-700' },
   { label: 'Withdraw', desc: 'Bank, UPI & ARPay', path: '/withdraw', icon: Banknote, accent: 'from-blue-500 to-blue-700' },
   { label: 'Play WinGo', desc: '30sec & Big steps', path: '/wingo', icon: Gamepad2, accent: 'from-purple-500 to-indigo-700' },
@@ -53,7 +53,7 @@ const QUICK_LINKS: { label: string; desc: string; path: RoutePath; icon: typeof 
 export function HomePage({ onNavigate }: HomePageProps) {
   return (
     <main>
-      {/* 1. Animated Hero + Gift Code + FULL 2nd/3rd Deposit Bonus Chart */}
+      {/* 1. Animated Hero + ₹1,000 Bonus Banner + Voice Note + Gift Code */}
       <DepositBonusHero />
 
       {/* 2. Quick Directory Grid */}
@@ -127,26 +127,24 @@ export function HomePage({ onNavigate }: HomePageProps) {
           <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-7 space-y-3.5">
               <h2 className="font-display text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">
-                All About Lottery 7 Platform
+                All About Lottery 7 (Lottery7) Platform
               </h2>
               <p className="text-base leading-relaxed text-gray-700">
-                <strong>Lottery 7</strong> (also searched as <strong>7 Lottery</strong> or{' '}
-                <strong>Lottery7</strong>) is an online gaming and entertainment platform focused
-                on <strong>WinGo and K3 games</strong>. Play WinGo 30sec, 1Min, 3Min, and 5Min
-                rounds, K3 dice draws, 5D lottery, Moto Racing, Slots, Fishing, PVC card games,
-                Sports, and live Casino inside one wallet.
+                <strong>Lottery 7</strong> (also searched as <strong>Lottery7</strong>) is an online
+                gaming and entertainment platform focused on <strong>WinGo and K3 games</strong>.
+                Play WinGo 30sec, 1Min, 3Min, and 5Min rounds, K3 dice draws, 5D lottery, Moto
+                Racing, Slots, Fishing, PVC card games, Sports, and live Casino inside one wallet.
               </p>
               <p className="text-sm leading-relaxed text-gray-600">
                 Complete your <strong>Lottery 7 Register</strong> and{' '}
-                <strong>Lottery 7 Login</strong> in seconds, install the{' '}
-                <strong>Lottery 7 APK</strong>, claim up to <strong>₹777</strong> from the 2nd
-                and 3rd recharge bonus chart, and deposit with <strong>UPI-QR (+2%)</strong> or{' '}
-                <strong>USDT (+3%)</strong>.
+                <strong>Lottery7 Login</strong> in seconds, install the{' '}
+                <strong>Lottery 7 APK</strong>, claim up to <strong>₹1,000</strong> bonus rewards,
+                and deposit with <strong>UPI-QR (+2%)</strong> or <strong>USDT (+3%)</strong>.
               </p>
             </div>
             <div className="lg:col-span-5 grid grid-cols-2 gap-3 tabular-nums">
               {[
-                { label: 'Max Deposit Bonus', value: '₹777', bg: 'bg-red-50 text-brand-dark border-red-100' },
+                { label: 'Welcome Bonus Up To', value: '₹1,000', bg: 'bg-red-50 text-brand-dark border-red-100' },
                 { label: 'UPI / ARPay Extra', value: '+2%', bg: 'bg-amber-50 text-amber-800 border-amber-100' },
                 { label: 'USDT Deposit Extra', value: '+3%', bg: 'bg-emerald-50 text-emerald-800 border-emerald-100' },
                 { label: 'Fastest WinGo', value: '30 sec', bg: 'bg-gray-100 text-gray-900 border-gray-200' },
@@ -197,7 +195,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 4. Lottery 7 Register Section */}
-      <section id="register" className="border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
+      <section id="register" className="l7-cv-section border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <AnnotatedPhone
             title="Lottery 7 Register"
@@ -228,7 +226,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 5. Lottery 7 Login Section (3 Clean Arrows: Number → Password → Log in) */}
-      <section id="login" className="border-b border-gray-200 bg-white py-14 sm:py-20">
+      <section id="login" className="l7-cv-section border-b border-gray-200 bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <AnnotatedPhone
             title="Lottery 7 Login"
@@ -260,7 +258,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 6. Activity Bonus & Recharge Chart Details */}
-      <section id="bonus" className="border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
+      <section id="bonus" className="l7-cv-section border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-16">
           <BonusTables />
 
@@ -275,7 +273,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 7. Payment Methods & How to Recharge */}
-      <section id="payment-methods" className="scroll-mt-20 border-b border-gray-200 bg-white py-14 sm:py-20">
+      <section id="payment-methods" className="l7-cv-section scroll-mt-20 border-b border-gray-200 bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-12">
           <div id="recharge" className="scroll-mt-20">
             <div className="mb-8 max-w-2xl">
@@ -340,7 +338,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 8. How to Withdraw */}
-      <section id="withdraw" className="border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
+      <section id="withdraw" className="l7-cv-section border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <AnnotatedPhone
             title="How to Withdraw"
@@ -364,7 +362,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 9. How to Play WinGo (2 Clean Arrows per screen: Lottery→WinGo, WinGo 30sec→Big) */}
-      <section id="wingo" className="border-b border-gray-200 bg-white py-14 sm:py-20">
+      <section id="wingo" className="l7-cv-section border-b border-gray-200 bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 space-y-16">
           <AnnotatedPhone
             title="How to Play WinGo — Select Game"
@@ -433,7 +431,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 10. Games & APK Band */}
-      <section className="border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
+      <section className="l7-cv-section border-b border-gray-200 bg-gray-50 py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -499,7 +497,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       {/* 10b. How Lottery 7 Protects Players */}
       <section
         id="how-lottery-7-protects-players"
-        className="scroll-mt-20 border-b border-gray-200 bg-white py-14 sm:py-16"
+        className="l7-cv-section scroll-mt-20 border-b border-gray-200 bg-white py-14 sm:py-16"
       >
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
@@ -541,7 +539,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       {/* 11. Dedicated 18+ Only & Responsible Play Compliance Section */}
       <section
         id="responsible-play"
-        className="scroll-mt-20 border-b border-gray-200 bg-red-50/40 py-12 sm:py-14"
+        className="l7-cv-section scroll-mt-20 border-b border-gray-200 bg-red-50/40 py-12 sm:py-14"
       >
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="rounded-2xl border border-red-200 bg-white p-6 sm:p-8 shadow-sm">
@@ -582,7 +580,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* 12. FAQ */}
-      <section id="faq" className="bg-white py-14 sm:py-20">
+      <section id="faq" className="l7-cv-section bg-white py-14 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <div className="mb-8">
             <h2 className="font-display text-2xl font-extrabold tracking-tight text-gray-900 sm:text-3xl">

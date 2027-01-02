@@ -3,13 +3,16 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useCallback, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { ROUTE_META, RoutePath } from './data/siteData';
 import { useSeo } from './hooks/useSeo';
 import { HomePage } from './pages/HomePage';
-import { SubPage } from './pages/SubPages';
+
+const SubPage = lazy(() =>
+  import('./pages/SubPages').then((m) => ({ default: m.SubPage }))
+);
 
 function resolveRoute(pathname: string): RoutePath {
   const clean = pathname.replace(/\/+$/, '') || '/';
@@ -50,7 +53,9 @@ export default function App() {
         {route === '/' ? (
           <HomePage onNavigate={navigate} />
         ) : (
-          <SubPage route={route} onNavigate={navigate} />
+          <Suspense fallback={<div className="min-h-[60vh] bg-white" />}>
+            <SubPage route={route} onNavigate={navigate} />
+          </Suspense>
         )}
       </div>
       <Footer onNavigate={navigate} />

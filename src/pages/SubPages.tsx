@@ -289,6 +289,10 @@ export function SubPage({ route, onNavigate }: SubPageProps) {
               <img
                 src={SCREENSHOTS.lobby}
                 alt="Lottery7 home lobby showing download icon and Add to Desktop banner"
+                width={589}
+                height={1280}
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="block w-full h-auto rounded-[20px]"
               />
@@ -613,7 +617,7 @@ export function SubPage({ route, onNavigate }: SubPageProps) {
             Bonus &amp; Platform Terms
           </h2>
           <p>
-            Promotional offers including the 2nd and 3rd recharge bonus chart (up to ₹777),
+            Promotional offers including welcome and recharge bonus rewards (up to ₹1,000),
             UPI/USDT extra percentages, gift codes, and daily attendance awards are governed by
             official platform rules and may be modified or withdrawn at any time without prior
             notice.

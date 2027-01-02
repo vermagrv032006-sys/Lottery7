@@ -24,7 +24,7 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-200/90 bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-gray-200/90 bg-white">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:gap-8">
         {/* Zone 1: Animated Brand Logo + Wordmark with Digit 7 */}
         <a
@@ -40,6 +40,9 @@ export function Header({ currentRoute, onNavigate }: HeaderProps) {
             <img
               src={SITE_BRAND.logo}
               alt="Lottery 7 logo"
+              width={32}
+              height={32}
+              decoding="async"
               referrerPolicy="no-referrer"
               className="h-full w-full rounded-lg object-cover"
             />

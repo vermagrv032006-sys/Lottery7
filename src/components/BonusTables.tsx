@@ -141,6 +141,9 @@ export function BonusTables() {
             <img
               src={SCREENSHOTS.bonusChart}
               alt="Official Lottery 7 2nd and 3rd recharge bonus chart"
+              width={589}
+              height={1280}
+              decoding="async"
               referrerPolicy="no-referrer"
               loading="lazy"
               className="block w-full h-auto rounded-[18px]"

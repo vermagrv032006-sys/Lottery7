@@ -28,6 +28,10 @@ export function Footer({ onNavigate }: FooterProps) {
               <img
                 src={SITE_BRAND.logo}
                 alt="Lottery 7 logo"
+                width={36}
+                height={36}
+                loading="lazy"
+                decoding="async"
                 referrerPolicy="no-referrer"
                 className="h-9 w-9 rounded-lg object-cover"
               />
@@ -36,9 +40,9 @@ export function Footer({ onNavigate }: FooterProps) {
               </span>
             </a>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-gray-400">
-              Lottery 7 is a WinGo and K3 game platform covering account register, login, Android
-              APK, 2nd &amp; 3rd recharge bonus chart up to ₹777, UPI &amp; USDT deposit, and fast
-              withdrawals.
+              Lottery 7 (Lottery7) is a WinGo and K3 game platform covering account register,
+              login, Android APK, ₹1,000 welcome &amp; recharge bonus rewards, UPI &amp; USDT
+              deposit, and fast withdrawals.
             </p>
             <div className="mt-5 inline-flex items-center gap-2.5 rounded-xl border border-gray-800 bg-gray-900 px-3.5 py-2.5">
               <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 border-red-500 bg-red-950/60 font-display text-xs font-extrabold text-red-400">

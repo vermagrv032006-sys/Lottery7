@@ -64,6 +64,9 @@ export function AnnotatedPhone({
               <img
                 src={imageSrc}
                 alt={imageAlt}
+                width={589}
+                height={1280}
+                decoding="async"
                 referrerPolicy="no-referrer"
                 onError={() => setImgError(true)}
                 className="block w-full h-auto select-none"

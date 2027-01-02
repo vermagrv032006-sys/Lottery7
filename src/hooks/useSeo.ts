@@ -73,12 +73,12 @@ export function useSeo(route: RoutePath) {
         description: meta.description,
         url: canonicalUrl,
         inLanguage: 'en-IN',
-        isPartOf: { '@id': `${origin}/#website` },
+        isPartOf: meta.path === '/' ? { '@id': `${origin}/#website` } : { '@id': `${origin}/#webpage` },
         primaryImageOfPage: {
           '@type': 'ImageObject',
           url: `${origin}${SITE_BRAND.logo}`,
         },
-        dateModified: '2026-12-30',
+        dateModified: '2027-01-02',
       },
     ];
 
@@ -86,12 +86,12 @@ export function useSeo(route: RoutePath) {
       graph.push({
         '@type': 'SoftwareApplication',
         name: 'Lottery 7',
-        alternateName: ['Lottery7', '7 Lottery'],
+        alternateName: ['Lottery7'],
         applicationCategory: 'GameApplication',
         operatingSystem: 'Android, Web',
         url: `${origin}/`,
         description:
-          'Online WinGo, K3, and 5D gaming platform with register, login, ₹777 recharge bonus chart, UPI & USDT payments.',
+          'Lottery 7 (Lottery7) online WinGo and K3 gaming platform with Login, Register, ₹1,000 bonus rewards, Android APK, and UPI & USDT payments.',
         offers: {
           '@type': 'Offer',
           price: '0',
